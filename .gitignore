@@ -1,3 +1,15 @@
+# Local research references
+/ref/
+.venv
+.DS_Store
+
+# Internal development planning and tracking
+/PLAN.md
+/PROGRESS.md
+
+# Node dependencies
+node_modules/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

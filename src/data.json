@@ -1,0 +1,3182 @@
+{
+  "meta": {
+    "source": "RAND HRS Longitudinal File 2022 V2; eligible Wave 16",
+    "cognitiveN": 11832,
+    "pairedN": 11794,
+    "confidenceDf": 73,
+    "confidenceMethod": "Survey-design standard error and t critical value for conditional mean"
+  },
+  "bins": [
+    {
+      "label": "0-3",
+      "overall": 0.822,
+      "low": 0.83,
+      "medium": 0.86,
+      "high": 0.769
+    },
+    {
+      "label": "4-7",
+      "overall": 3.673,
+      "low": 4.159,
+      "medium": 4.285,
+      "high": 3.132
+    },
+    {
+      "label": "8-11",
+      "overall": 11.08,
+      "low": 14.003,
+      "medium": 12.103,
+      "high": 9.481
+    },
+    {
+      "label": "12-15",
+      "overall": 26.727,
+      "low": 28.951,
+      "medium": 27.461,
+      "high": 25.614
+    },
+    {
+      "label": "16-19",
+      "overall": 37.542,
+      "low": 34.915,
+      "medium": 37.542,
+      "high": 38.414
+    },
+    {
+      "label": "20-23",
+      "overall": 17.33,
+      "low": 15.346,
+      "medium": 15.17,
+      "high": 19.3
+    },
+    {
+      "label": "24-27",
+      "overall": 2.826,
+      "low": 1.797,
+      "medium": 2.579,
+      "high": 3.29
+    }
+  ],
+  "predictions": [
+    {
+      "age": 60,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 12.6936,
+      "lower": 12.2735,
+      "upper": 13.1136
+    },
+    {
+      "age": 61,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 12.5579,
+      "lower": 12.1424,
+      "upper": 12.9735
+    },
+    {
+      "age": 62,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 12.4223,
+      "lower": 12.011,
+      "upper": 12.8336
+    },
+    {
+      "age": 63,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 12.2866,
+      "lower": 11.8794,
+      "upper": 12.6939
+    },
+    {
+      "age": 64,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 12.151,
+      "lower": 11.7475,
+      "upper": 12.5545
+    },
+    {
+      "age": 65,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 12.0153,
+      "lower": 11.6154,
+      "upper": 12.4153
+    },
+    {
+      "age": 66,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 11.8797,
+      "lower": 11.4831,
+      "upper": 12.2763
+    },
+    {
+      "age": 67,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 11.7441,
+      "lower": 11.3505,
+      "upper": 12.1377
+    },
+    {
+      "age": 68,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 11.6084,
+      "lower": 11.2176,
+      "upper": 11.9992
+    },
+    {
+      "age": 69,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 11.4728,
+      "lower": 11.0845,
+      "upper": 11.8611
+    },
+    {
+      "age": 70,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 11.3371,
+      "lower": 10.951,
+      "upper": 11.7232
+    },
+    {
+      "age": 71,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 11.2015,
+      "lower": 10.8174,
+      "upper": 11.5856
+    },
+    {
+      "age": 72,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 11.0658,
+      "lower": 10.6834,
+      "upper": 11.4483
+    },
+    {
+      "age": 73,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 10.9302,
+      "lower": 10.5491,
+      "upper": 11.3112
+    },
+    {
+      "age": 74,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 10.7945,
+      "lower": 10.4146,
+      "upper": 11.1745
+    },
+    {
+      "age": 75,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 10.6589,
+      "lower": 10.2797,
+      "upper": 11.0381
+    },
+    {
+      "age": 76,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 10.5232,
+      "lower": 10.1446,
+      "upper": 10.9019
+    },
+    {
+      "age": 77,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 10.3876,
+      "lower": 10.0092,
+      "upper": 10.766
+    },
+    {
+      "age": 78,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 10.252,
+      "lower": 9.8734,
+      "upper": 10.6305
+    },
+    {
+      "age": 79,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 10.1163,
+      "lower": 9.7374,
+      "upper": 10.4952
+    },
+    {
+      "age": 80,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 9.9807,
+      "lower": 9.6011,
+      "upper": 10.3602
+    },
+    {
+      "age": 81,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 9.845,
+      "lower": 9.4645,
+      "upper": 10.2256
+    },
+    {
+      "age": 82,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 9.7094,
+      "lower": 9.3276,
+      "upper": 10.0912
+    },
+    {
+      "age": 83,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 9.5737,
+      "lower": 9.1904,
+      "upper": 9.9571
+    },
+    {
+      "age": 84,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 9.4381,
+      "lower": 9.0529,
+      "upper": 9.8232
+    },
+    {
+      "age": 85,
+      "education": "Less than high school",
+      "sleep": "Low",
+      "estimate": 9.3024,
+      "lower": 8.9152,
+      "upper": 9.6897
+    },
+    {
+      "age": 60,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 15.1975,
+      "lower": 14.7133,
+      "upper": 15.6817
+    },
+    {
+      "age": 61,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 15.0619,
+      "lower": 14.5793,
+      "upper": 15.5445
+    },
+    {
+      "age": 62,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 14.9262,
+      "lower": 14.445,
+      "upper": 15.4074
+    },
+    {
+      "age": 63,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 14.7906,
+      "lower": 14.3105,
+      "upper": 15.2706
+    },
+    {
+      "age": 64,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 14.6549,
+      "lower": 14.1758,
+      "upper": 15.1341
+    },
+    {
+      "age": 65,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 14.5193,
+      "lower": 14.0409,
+      "upper": 14.9977
+    },
+    {
+      "age": 66,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 14.3836,
+      "lower": 13.9057,
+      "upper": 14.8616
+    },
+    {
+      "age": 67,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 14.248,
+      "lower": 13.7703,
+      "upper": 14.7257
+    },
+    {
+      "age": 68,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 14.1124,
+      "lower": 13.6346,
+      "upper": 14.5901
+    },
+    {
+      "age": 69,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 13.9767,
+      "lower": 13.4987,
+      "upper": 14.4547
+    },
+    {
+      "age": 70,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 13.8411,
+      "lower": 13.3626,
+      "upper": 14.3195
+    },
+    {
+      "age": 71,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 13.7054,
+      "lower": 13.2262,
+      "upper": 14.1846
+    },
+    {
+      "age": 72,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 13.5698,
+      "lower": 13.0897,
+      "upper": 14.0499
+    },
+    {
+      "age": 73,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 13.4341,
+      "lower": 12.9528,
+      "upper": 13.9154
+    },
+    {
+      "age": 74,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 13.2985,
+      "lower": 12.8158,
+      "upper": 13.7812
+    },
+    {
+      "age": 75,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 13.1628,
+      "lower": 12.6785,
+      "upper": 13.6472
+    },
+    {
+      "age": 76,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 13.0272,
+      "lower": 12.541,
+      "upper": 13.5134
+    },
+    {
+      "age": 77,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 12.8915,
+      "lower": 12.4033,
+      "upper": 13.3798
+    },
+    {
+      "age": 78,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 12.7559,
+      "lower": 12.2654,
+      "upper": 13.2465
+    },
+    {
+      "age": 79,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 12.6203,
+      "lower": 12.1272,
+      "upper": 13.1133
+    },
+    {
+      "age": 80,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 12.4846,
+      "lower": 11.9888,
+      "upper": 12.9804
+    },
+    {
+      "age": 81,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 12.349,
+      "lower": 11.8502,
+      "upper": 12.8477
+    },
+    {
+      "age": 82,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 12.2133,
+      "lower": 11.7115,
+      "upper": 12.7152
+    },
+    {
+      "age": 83,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 12.0777,
+      "lower": 11.5725,
+      "upper": 12.5829
+    },
+    {
+      "age": 84,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 11.942,
+      "lower": 11.4333,
+      "upper": 12.4508
+    },
+    {
+      "age": 85,
+      "education": "GED",
+      "sleep": "Low",
+      "estimate": 11.8064,
+      "lower": 11.2939,
+      "upper": 12.3189
+    },
+    {
+      "age": 60,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 15.7892,
+      "lower": 15.4724,
+      "upper": 16.106
+    },
+    {
+      "age": 61,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 15.6536,
+      "lower": 15.3397,
+      "upper": 15.9674
+    },
+    {
+      "age": 62,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 15.5179,
+      "lower": 15.2067,
+      "upper": 15.8291
+    },
+    {
+      "age": 63,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 15.3823,
+      "lower": 15.0733,
+      "upper": 15.6912
+    },
+    {
+      "age": 64,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 15.2466,
+      "lower": 14.9396,
+      "upper": 15.5536
+    },
+    {
+      "age": 65,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 15.111,
+      "lower": 14.8055,
+      "upper": 15.4164
+    },
+    {
+      "age": 66,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 14.9753,
+      "lower": 14.6711,
+      "upper": 15.2796
+    },
+    {
+      "age": 67,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 14.8397,
+      "lower": 14.5363,
+      "upper": 15.1431
+    },
+    {
+      "age": 68,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 14.704,
+      "lower": 14.4011,
+      "upper": 15.0069
+    },
+    {
+      "age": 69,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 14.5684,
+      "lower": 14.2656,
+      "upper": 14.8712
+    },
+    {
+      "age": 70,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 14.4328,
+      "lower": 14.1297,
+      "upper": 14.7358
+    },
+    {
+      "age": 71,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 14.2971,
+      "lower": 13.9934,
+      "upper": 14.6008
+    },
+    {
+      "age": 72,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 14.1615,
+      "lower": 13.8568,
+      "upper": 14.4661
+    },
+    {
+      "age": 73,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 14.0258,
+      "lower": 13.7198,
+      "upper": 14.3318
+    },
+    {
+      "age": 74,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 13.8902,
+      "lower": 13.5824,
+      "upper": 14.1979
+    },
+    {
+      "age": 75,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 13.7545,
+      "lower": 13.4447,
+      "upper": 14.0643
+    },
+    {
+      "age": 76,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 13.6189,
+      "lower": 13.3067,
+      "upper": 13.9311
+    },
+    {
+      "age": 77,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 13.4832,
+      "lower": 13.1683,
+      "upper": 13.7982
+    },
+    {
+      "age": 78,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 13.3476,
+      "lower": 13.0296,
+      "upper": 13.6656
+    },
+    {
+      "age": 79,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 13.2119,
+      "lower": 12.8905,
+      "upper": 13.5334
+    },
+    {
+      "age": 80,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 13.0763,
+      "lower": 12.7512,
+      "upper": 13.4014
+    },
+    {
+      "age": 81,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 12.9407,
+      "lower": 12.6115,
+      "upper": 13.2698
+    },
+    {
+      "age": 82,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 12.805,
+      "lower": 12.4716,
+      "upper": 13.1384
+    },
+    {
+      "age": 83,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 12.6694,
+      "lower": 12.3314,
+      "upper": 13.0074
+    },
+    {
+      "age": 84,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 12.5337,
+      "lower": 12.1909,
+      "upper": 12.8766
+    },
+    {
+      "age": 85,
+      "education": "High school graduate",
+      "sleep": "Low",
+      "estimate": 12.3981,
+      "lower": 12.0502,
+      "upper": 12.746
+    },
+    {
+      "age": 60,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 16.8557,
+      "lower": 16.5658,
+      "upper": 17.1455
+    },
+    {
+      "age": 61,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 16.72,
+      "lower": 16.432,
+      "upper": 17.008
+    },
+    {
+      "age": 62,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 16.5844,
+      "lower": 16.2979,
+      "upper": 16.8708
+    },
+    {
+      "age": 63,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 16.4487,
+      "lower": 16.1634,
+      "upper": 16.7341
+    },
+    {
+      "age": 64,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 16.3131,
+      "lower": 16.0285,
+      "upper": 16.5977
+    },
+    {
+      "age": 65,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 16.1774,
+      "lower": 15.8932,
+      "upper": 16.4617
+    },
+    {
+      "age": 66,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 16.0418,
+      "lower": 15.7575,
+      "upper": 16.3261
+    },
+    {
+      "age": 67,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 15.9061,
+      "lower": 15.6214,
+      "upper": 16.1909
+    },
+    {
+      "age": 68,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 15.7705,
+      "lower": 15.4849,
+      "upper": 16.056
+    },
+    {
+      "age": 69,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 15.6349,
+      "lower": 15.3481,
+      "upper": 15.9216
+    },
+    {
+      "age": 70,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 15.4992,
+      "lower": 15.2108,
+      "upper": 15.7876
+    },
+    {
+      "age": 71,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 15.3636,
+      "lower": 15.0732,
+      "upper": 15.6539
+    },
+    {
+      "age": 72,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 15.2279,
+      "lower": 14.9352,
+      "upper": 15.5206
+    },
+    {
+      "age": 73,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 15.0923,
+      "lower": 14.7969,
+      "upper": 15.3877
+    },
+    {
+      "age": 74,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 14.9566,
+      "lower": 14.6582,
+      "upper": 15.2551
+    },
+    {
+      "age": 75,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 14.821,
+      "lower": 14.5191,
+      "upper": 15.1228
+    },
+    {
+      "age": 76,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 14.6853,
+      "lower": 14.3798,
+      "upper": 14.9909
+    },
+    {
+      "age": 77,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 14.5497,
+      "lower": 14.2401,
+      "upper": 14.8593
+    },
+    {
+      "age": 78,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 14.414,
+      "lower": 14.1001,
+      "upper": 14.728
+    },
+    {
+      "age": 79,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 14.2784,
+      "lower": 13.9598,
+      "upper": 14.597
+    },
+    {
+      "age": 80,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 14.1428,
+      "lower": 13.8192,
+      "upper": 14.4663
+    },
+    {
+      "age": 81,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 14.0071,
+      "lower": 13.6784,
+      "upper": 14.3358
+    },
+    {
+      "age": 82,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 13.8715,
+      "lower": 13.5373,
+      "upper": 14.2056
+    },
+    {
+      "age": 83,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 13.7358,
+      "lower": 13.396,
+      "upper": 14.0757
+    },
+    {
+      "age": 84,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 13.6002,
+      "lower": 13.2544,
+      "upper": 13.9459
+    },
+    {
+      "age": 85,
+      "education": "Some college",
+      "sleep": "Low",
+      "estimate": 13.4645,
+      "lower": 13.1126,
+      "upper": 13.8164
+    },
+    {
+      "age": 60,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 18.3707,
+      "lower": 18.063,
+      "upper": 18.6785
+    },
+    {
+      "age": 61,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 18.2351,
+      "lower": 17.9294,
+      "upper": 18.5407
+    },
+    {
+      "age": 62,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 18.0994,
+      "lower": 17.7956,
+      "upper": 18.4033
+    },
+    {
+      "age": 63,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 17.9638,
+      "lower": 17.6613,
+      "upper": 18.2663
+    },
+    {
+      "age": 64,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 17.8282,
+      "lower": 17.5267,
+      "upper": 18.1296
+    },
+    {
+      "age": 65,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 17.6925,
+      "lower": 17.3918,
+      "upper": 17.9933
+    },
+    {
+      "age": 66,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 17.5569,
+      "lower": 17.2564,
+      "upper": 17.8573
+    },
+    {
+      "age": 67,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 17.4212,
+      "lower": 17.1207,
+      "upper": 17.7217
+    },
+    {
+      "age": 68,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 17.2856,
+      "lower": 16.9846,
+      "upper": 17.5865
+    },
+    {
+      "age": 69,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 17.1499,
+      "lower": 16.8482,
+      "upper": 17.4517
+    },
+    {
+      "age": 70,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 17.0143,
+      "lower": 16.7114,
+      "upper": 17.3172
+    },
+    {
+      "age": 71,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 16.8786,
+      "lower": 16.5742,
+      "upper": 17.1831
+    },
+    {
+      "age": 72,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 16.743,
+      "lower": 16.4366,
+      "upper": 17.0494
+    },
+    {
+      "age": 73,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 16.6074,
+      "lower": 16.2987,
+      "upper": 16.916
+    },
+    {
+      "age": 74,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 16.4717,
+      "lower": 16.1605,
+      "upper": 16.7829
+    },
+    {
+      "age": 75,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 16.3361,
+      "lower": 16.0219,
+      "upper": 16.6502
+    },
+    {
+      "age": 76,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 16.2004,
+      "lower": 15.883,
+      "upper": 16.5178
+    },
+    {
+      "age": 77,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 16.0648,
+      "lower": 15.7438,
+      "upper": 16.3857
+    },
+    {
+      "age": 78,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 15.9291,
+      "lower": 15.6043,
+      "upper": 16.254
+    },
+    {
+      "age": 79,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 15.7935,
+      "lower": 15.4645,
+      "upper": 16.1225
+    },
+    {
+      "age": 80,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 15.6578,
+      "lower": 15.3244,
+      "upper": 15.9913
+    },
+    {
+      "age": 81,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 15.5222,
+      "lower": 15.184,
+      "upper": 15.8604
+    },
+    {
+      "age": 82,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 15.3865,
+      "lower": 15.0434,
+      "upper": 15.7297
+    },
+    {
+      "age": 83,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 15.2509,
+      "lower": 14.9025,
+      "upper": 15.5993
+    },
+    {
+      "age": 84,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 15.1153,
+      "lower": 14.7614,
+      "upper": 15.4692
+    },
+    {
+      "age": 85,
+      "education": "College and above",
+      "sleep": "Low",
+      "estimate": 14.9796,
+      "lower": 14.62,
+      "upper": 15.3392
+    },
+    {
+      "age": 60,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 12.8732,
+      "lower": 12.5122,
+      "upper": 13.2342
+    },
+    {
+      "age": 61,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 12.7375,
+      "lower": 12.3814,
+      "upper": 13.0936
+    },
+    {
+      "age": 62,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 12.6019,
+      "lower": 12.2505,
+      "upper": 12.9533
+    },
+    {
+      "age": 63,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 12.4662,
+      "lower": 12.1192,
+      "upper": 12.8133
+    },
+    {
+      "age": 64,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 12.3306,
+      "lower": 11.9877,
+      "upper": 12.6735
+    },
+    {
+      "age": 65,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 12.195,
+      "lower": 11.8559,
+      "upper": 12.534
+    },
+    {
+      "age": 66,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 12.0593,
+      "lower": 11.7238,
+      "upper": 12.3948
+    },
+    {
+      "age": 67,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 11.9237,
+      "lower": 11.5914,
+      "upper": 12.2559
+    },
+    {
+      "age": 68,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 11.788,
+      "lower": 11.4587,
+      "upper": 12.1173
+    },
+    {
+      "age": 69,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 11.6524,
+      "lower": 11.3257,
+      "upper": 11.979
+    },
+    {
+      "age": 70,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 11.5167,
+      "lower": 11.1924,
+      "upper": 11.8411
+    },
+    {
+      "age": 71,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 11.3811,
+      "lower": 11.0587,
+      "upper": 11.7035
+    },
+    {
+      "age": 72,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 11.2454,
+      "lower": 10.9247,
+      "upper": 11.5662
+    },
+    {
+      "age": 73,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 11.1098,
+      "lower": 10.7904,
+      "upper": 11.4292
+    },
+    {
+      "age": 74,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 10.9741,
+      "lower": 10.6557,
+      "upper": 11.2926
+    },
+    {
+      "age": 75,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 10.8385,
+      "lower": 10.5206,
+      "upper": 11.1564
+    },
+    {
+      "age": 76,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 10.7029,
+      "lower": 10.3852,
+      "upper": 11.0205
+    },
+    {
+      "age": 77,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 10.5672,
+      "lower": 10.2495,
+      "upper": 10.8849
+    },
+    {
+      "age": 78,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 10.4316,
+      "lower": 10.1134,
+      "upper": 10.7498
+    },
+    {
+      "age": 79,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 10.2959,
+      "lower": 9.9769,
+      "upper": 10.6149
+    },
+    {
+      "age": 80,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 10.1603,
+      "lower": 9.8401,
+      "upper": 10.4804
+    },
+    {
+      "age": 81,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 10.0246,
+      "lower": 9.703,
+      "upper": 10.3463
+    },
+    {
+      "age": 82,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 9.889,
+      "lower": 9.5655,
+      "upper": 10.2125
+    },
+    {
+      "age": 83,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 9.7533,
+      "lower": 9.4277,
+      "upper": 10.079
+    },
+    {
+      "age": 84,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 9.6177,
+      "lower": 9.2895,
+      "upper": 9.9458
+    },
+    {
+      "age": 85,
+      "education": "Less than high school",
+      "sleep": "Medium",
+      "estimate": 9.4821,
+      "lower": 9.1511,
+      "upper": 9.813
+    },
+    {
+      "age": 60,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 15.3771,
+      "lower": 14.9233,
+      "upper": 15.8309
+    },
+    {
+      "age": 61,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 15.2415,
+      "lower": 14.7892,
+      "upper": 15.6938
+    },
+    {
+      "age": 62,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 15.1058,
+      "lower": 14.6547,
+      "upper": 15.5569
+    },
+    {
+      "age": 63,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 14.9702,
+      "lower": 14.5201,
+      "upper": 15.4203
+    },
+    {
+      "age": 64,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 14.8345,
+      "lower": 14.3852,
+      "upper": 15.2839
+    },
+    {
+      "age": 65,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 14.6989,
+      "lower": 14.25,
+      "upper": 15.1478
+    },
+    {
+      "age": 66,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 14.5633,
+      "lower": 14.1146,
+      "upper": 15.0119
+    },
+    {
+      "age": 67,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 14.4276,
+      "lower": 13.9789,
+      "upper": 14.8763
+    },
+    {
+      "age": 68,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 14.292,
+      "lower": 13.843,
+      "upper": 14.7409
+    },
+    {
+      "age": 69,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 14.1563,
+      "lower": 13.7069,
+      "upper": 14.6058
+    },
+    {
+      "age": 70,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 14.0207,
+      "lower": 13.5705,
+      "upper": 14.4709
+    },
+    {
+      "age": 71,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 13.885,
+      "lower": 13.4338,
+      "upper": 14.3362
+    },
+    {
+      "age": 72,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 13.7494,
+      "lower": 13.2969,
+      "upper": 14.2018
+    },
+    {
+      "age": 73,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 13.6137,
+      "lower": 13.1598,
+      "upper": 14.0677
+    },
+    {
+      "age": 74,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 13.4781,
+      "lower": 13.0224,
+      "upper": 13.9338
+    },
+    {
+      "age": 75,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 13.3424,
+      "lower": 12.8848,
+      "upper": 13.8001
+    },
+    {
+      "age": 76,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 13.2068,
+      "lower": 12.7469,
+      "upper": 13.6667
+    },
+    {
+      "age": 77,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 13.0712,
+      "lower": 12.6089,
+      "upper": 13.5335
+    },
+    {
+      "age": 78,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 12.9355,
+      "lower": 12.4705,
+      "upper": 13.4005
+    },
+    {
+      "age": 79,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 12.7999,
+      "lower": 12.332,
+      "upper": 13.2677
+    },
+    {
+      "age": 80,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 12.6642,
+      "lower": 12.1932,
+      "upper": 13.1352
+    },
+    {
+      "age": 81,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 12.5286,
+      "lower": 12.0543,
+      "upper": 13.0029
+    },
+    {
+      "age": 82,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 12.3929,
+      "lower": 11.9151,
+      "upper": 12.8708
+    },
+    {
+      "age": 83,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 12.2573,
+      "lower": 11.7757,
+      "upper": 12.7389
+    },
+    {
+      "age": 84,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 12.1216,
+      "lower": 11.6361,
+      "upper": 12.6072
+    },
+    {
+      "age": 85,
+      "education": "GED",
+      "sleep": "Medium",
+      "estimate": 11.986,
+      "lower": 11.4963,
+      "upper": 12.4757
+    },
+    {
+      "age": 60,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 15.9688,
+      "lower": 15.7084,
+      "upper": 16.2292
+    },
+    {
+      "age": 61,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 15.8332,
+      "lower": 15.5759,
+      "upper": 16.0904
+    },
+    {
+      "age": 62,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 15.6975,
+      "lower": 15.443,
+      "upper": 15.952
+    },
+    {
+      "age": 63,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 15.5619,
+      "lower": 15.3097,
+      "upper": 15.814
+    },
+    {
+      "age": 64,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 15.4262,
+      "lower": 15.176,
+      "upper": 15.6765
+    },
+    {
+      "age": 65,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 15.2906,
+      "lower": 15.0418,
+      "upper": 15.5393
+    },
+    {
+      "age": 66,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 15.1549,
+      "lower": 14.9072,
+      "upper": 15.4027
+    },
+    {
+      "age": 67,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 15.0193,
+      "lower": 14.7722,
+      "upper": 15.2664
+    },
+    {
+      "age": 68,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 14.8837,
+      "lower": 14.6366,
+      "upper": 15.1307
+    },
+    {
+      "age": 69,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 14.748,
+      "lower": 14.5007,
+      "upper": 14.9953
+    },
+    {
+      "age": 70,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 14.6124,
+      "lower": 14.3643,
+      "upper": 14.8605
+    },
+    {
+      "age": 71,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 14.4767,
+      "lower": 14.2274,
+      "upper": 14.726
+    },
+    {
+      "age": 72,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 14.3411,
+      "lower": 14.0901,
+      "upper": 14.5921
+    },
+    {
+      "age": 73,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 14.2054,
+      "lower": 13.9523,
+      "upper": 14.4585
+    },
+    {
+      "age": 74,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 14.0698,
+      "lower": 13.8142,
+      "upper": 14.3254
+    },
+    {
+      "age": 75,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 13.9341,
+      "lower": 13.6756,
+      "upper": 14.1927
+    },
+    {
+      "age": 76,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 13.7985,
+      "lower": 13.5367,
+      "upper": 14.0603
+    },
+    {
+      "age": 77,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 13.6628,
+      "lower": 13.3973,
+      "upper": 13.9284
+    },
+    {
+      "age": 78,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 13.5272,
+      "lower": 13.2576,
+      "upper": 13.7968
+    },
+    {
+      "age": 79,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 13.3916,
+      "lower": 13.1175,
+      "upper": 13.6656
+    },
+    {
+      "age": 80,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 13.2559,
+      "lower": 12.9772,
+      "upper": 13.5347
+    },
+    {
+      "age": 81,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 13.1203,
+      "lower": 12.8364,
+      "upper": 13.4041
+    },
+    {
+      "age": 82,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 12.9846,
+      "lower": 12.6954,
+      "upper": 13.2738
+    },
+    {
+      "age": 83,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 12.849,
+      "lower": 12.5542,
+      "upper": 13.1438
+    },
+    {
+      "age": 84,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 12.7133,
+      "lower": 12.4126,
+      "upper": 13.0141
+    },
+    {
+      "age": 85,
+      "education": "High school graduate",
+      "sleep": "Medium",
+      "estimate": 12.5777,
+      "lower": 12.2708,
+      "upper": 12.8846
+    },
+    {
+      "age": 60,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 17.0353,
+      "lower": 16.7821,
+      "upper": 17.2884
+    },
+    {
+      "age": 61,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 16.8996,
+      "lower": 16.6482,
+      "upper": 17.151
+    },
+    {
+      "age": 62,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 16.764,
+      "lower": 16.5138,
+      "upper": 17.0141
+    },
+    {
+      "age": 63,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 16.6283,
+      "lower": 16.379,
+      "upper": 16.8776
+    },
+    {
+      "age": 64,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 16.4927,
+      "lower": 16.2438,
+      "upper": 16.7416
+    },
+    {
+      "age": 65,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 16.357,
+      "lower": 16.1081,
+      "upper": 16.606
+    },
+    {
+      "age": 66,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 16.2214,
+      "lower": 15.9719,
+      "upper": 16.4709
+    },
+    {
+      "age": 67,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 16.0858,
+      "lower": 15.8353,
+      "upper": 16.3362
+    },
+    {
+      "age": 68,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 15.9501,
+      "lower": 15.6983,
+      "upper": 16.2019
+    },
+    {
+      "age": 69,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 15.8145,
+      "lower": 15.5608,
+      "upper": 16.0681
+    },
+    {
+      "age": 70,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 15.6788,
+      "lower": 15.4229,
+      "upper": 15.9347
+    },
+    {
+      "age": 71,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 15.5432,
+      "lower": 15.2846,
+      "upper": 15.8017
+    },
+    {
+      "age": 72,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 15.4075,
+      "lower": 15.1459,
+      "upper": 15.6691
+    },
+    {
+      "age": 73,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 15.2719,
+      "lower": 15.0068,
+      "upper": 15.5369
+    },
+    {
+      "age": 74,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 15.1362,
+      "lower": 14.8674,
+      "upper": 15.4051
+    },
+    {
+      "age": 75,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 15.0006,
+      "lower": 14.7275,
+      "upper": 15.2737
+    },
+    {
+      "age": 76,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 14.8649,
+      "lower": 14.5874,
+      "upper": 15.1425
+    },
+    {
+      "age": 77,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 14.7293,
+      "lower": 14.4469,
+      "upper": 15.0117
+    },
+    {
+      "age": 78,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 14.5937,
+      "lower": 14.3061,
+      "upper": 14.8813
+    },
+    {
+      "age": 79,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 14.458,
+      "lower": 14.165,
+      "upper": 14.7511
+    },
+    {
+      "age": 80,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 14.3224,
+      "lower": 14.0236,
+      "upper": 14.6211
+    },
+    {
+      "age": 81,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 14.1867,
+      "lower": 13.882,
+      "upper": 14.4915
+    },
+    {
+      "age": 82,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 14.0511,
+      "lower": 13.7401,
+      "upper": 14.3621
+    },
+    {
+      "age": 83,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 13.9154,
+      "lower": 13.598,
+      "upper": 14.2329
+    },
+    {
+      "age": 84,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 13.7798,
+      "lower": 13.4557,
+      "upper": 14.1039
+    },
+    {
+      "age": 85,
+      "education": "Some college",
+      "sleep": "Medium",
+      "estimate": 13.6441,
+      "lower": 13.3132,
+      "upper": 13.9751
+    },
+    {
+      "age": 60,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 18.5503,
+      "lower": 18.3296,
+      "upper": 18.7711
+    },
+    {
+      "age": 61,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 18.4147,
+      "lower": 18.1964,
+      "upper": 18.633
+    },
+    {
+      "age": 62,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 18.2791,
+      "lower": 18.0627,
+      "upper": 18.4954
+    },
+    {
+      "age": 63,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 18.1434,
+      "lower": 17.9285,
+      "upper": 18.3583
+    },
+    {
+      "age": 64,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 18.0078,
+      "lower": 17.7938,
+      "upper": 18.2217
+    },
+    {
+      "age": 65,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 17.8721,
+      "lower": 17.6586,
+      "upper": 18.0857
+    },
+    {
+      "age": 66,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 17.7365,
+      "lower": 17.5228,
+      "upper": 17.9501
+    },
+    {
+      "age": 67,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 17.6008,
+      "lower": 17.3866,
+      "upper": 17.8151
+    },
+    {
+      "age": 68,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 17.4652,
+      "lower": 17.2498,
+      "upper": 17.6806
+    },
+    {
+      "age": 69,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 17.3295,
+      "lower": 17.1125,
+      "upper": 17.5466
+    },
+    {
+      "age": 70,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 17.1939,
+      "lower": 16.9747,
+      "upper": 17.4131
+    },
+    {
+      "age": 71,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 17.0583,
+      "lower": 16.8364,
+      "upper": 17.2801
+    },
+    {
+      "age": 72,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 16.9226,
+      "lower": 16.6976,
+      "upper": 17.1476
+    },
+    {
+      "age": 73,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 16.787,
+      "lower": 16.5584,
+      "upper": 17.0155
+    },
+    {
+      "age": 74,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 16.6513,
+      "lower": 16.4188,
+      "upper": 16.8838
+    },
+    {
+      "age": 75,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 16.5157,
+      "lower": 16.2788,
+      "upper": 16.7526
+    },
+    {
+      "age": 76,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 16.38,
+      "lower": 16.1384,
+      "upper": 16.6217
+    },
+    {
+      "age": 77,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 16.2444,
+      "lower": 15.9976,
+      "upper": 16.4912
+    },
+    {
+      "age": 78,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 16.1087,
+      "lower": 15.8565,
+      "upper": 16.361
+    },
+    {
+      "age": 79,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 15.9731,
+      "lower": 15.715,
+      "upper": 16.2311
+    },
+    {
+      "age": 80,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 15.8374,
+      "lower": 15.5733,
+      "upper": 16.1016
+    },
+    {
+      "age": 81,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 15.7018,
+      "lower": 15.4313,
+      "upper": 15.9723
+    },
+    {
+      "age": 82,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 15.5662,
+      "lower": 15.289,
+      "upper": 15.8433
+    },
+    {
+      "age": 83,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 15.4305,
+      "lower": 15.1465,
+      "upper": 15.7145
+    },
+    {
+      "age": 84,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 15.2949,
+      "lower": 15.0038,
+      "upper": 15.5859
+    },
+    {
+      "age": 85,
+      "education": "College and above",
+      "sleep": "Medium",
+      "estimate": 15.1592,
+      "lower": 14.8608,
+      "upper": 15.4576
+    },
+    {
+      "age": 60,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 13.4529,
+      "lower": 13.0456,
+      "upper": 13.8602
+    },
+    {
+      "age": 61,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 13.3172,
+      "lower": 12.9156,
+      "upper": 13.7189
+    },
+    {
+      "age": 62,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 13.1816,
+      "lower": 12.7854,
+      "upper": 13.5778
+    },
+    {
+      "age": 63,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 13.0459,
+      "lower": 12.655,
+      "upper": 13.4369
+    },
+    {
+      "age": 64,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 12.9103,
+      "lower": 12.5243,
+      "upper": 13.2963
+    },
+    {
+      "age": 65,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 12.7747,
+      "lower": 12.3935,
+      "upper": 13.1558
+    },
+    {
+      "age": 66,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 12.639,
+      "lower": 12.2624,
+      "upper": 13.0156
+    },
+    {
+      "age": 67,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 12.5034,
+      "lower": 12.131,
+      "upper": 12.8757
+    },
+    {
+      "age": 68,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 12.3677,
+      "lower": 11.9994,
+      "upper": 12.736
+    },
+    {
+      "age": 69,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 12.2321,
+      "lower": 11.8676,
+      "upper": 12.5966
+    },
+    {
+      "age": 70,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 12.0964,
+      "lower": 11.7354,
+      "upper": 12.4574
+    },
+    {
+      "age": 71,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 11.9608,
+      "lower": 11.603,
+      "upper": 12.3185
+    },
+    {
+      "age": 72,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 11.8251,
+      "lower": 11.4703,
+      "upper": 12.1799
+    },
+    {
+      "age": 73,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 11.6895,
+      "lower": 11.3373,
+      "upper": 12.0416
+    },
+    {
+      "age": 74,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 11.5539,
+      "lower": 11.2041,
+      "upper": 11.9036
+    },
+    {
+      "age": 75,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 11.4182,
+      "lower": 11.0705,
+      "upper": 11.766
+    },
+    {
+      "age": 76,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 11.2826,
+      "lower": 10.9366,
+      "upper": 11.6286
+    },
+    {
+      "age": 77,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 11.1469,
+      "lower": 10.8023,
+      "upper": 11.4915
+    },
+    {
+      "age": 78,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 11.0113,
+      "lower": 10.6678,
+      "upper": 11.3548
+    },
+    {
+      "age": 79,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 10.8756,
+      "lower": 10.5329,
+      "upper": 11.2183
+    },
+    {
+      "age": 80,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 10.74,
+      "lower": 10.3977,
+      "upper": 11.0822
+    },
+    {
+      "age": 81,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 10.6043,
+      "lower": 10.2622,
+      "upper": 10.9465
+    },
+    {
+      "age": 82,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 10.4687,
+      "lower": 10.1264,
+      "upper": 10.811
+    },
+    {
+      "age": 83,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 10.333,
+      "lower": 9.9902,
+      "upper": 10.6759
+    },
+    {
+      "age": 84,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 10.1974,
+      "lower": 9.8537,
+      "upper": 10.5411
+    },
+    {
+      "age": 85,
+      "education": "Less than high school",
+      "sleep": "High",
+      "estimate": 10.0618,
+      "lower": 9.7169,
+      "upper": 10.4067
+    },
+    {
+      "age": 60,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 15.9568,
+      "lower": 15.5015,
+      "upper": 16.4122
+    },
+    {
+      "age": 61,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 15.8212,
+      "lower": 15.3685,
+      "upper": 16.2739
+    },
+    {
+      "age": 62,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 15.6855,
+      "lower": 15.2352,
+      "upper": 16.1359
+    },
+    {
+      "age": 63,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 15.5499,
+      "lower": 15.1017,
+      "upper": 15.9981
+    },
+    {
+      "age": 64,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 15.4142,
+      "lower": 14.968,
+      "upper": 15.8605
+    },
+    {
+      "age": 65,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 15.2786,
+      "lower": 14.834,
+      "upper": 15.7232
+    },
+    {
+      "age": 66,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 15.143,
+      "lower": 14.6998,
+      "upper": 15.5861
+    },
+    {
+      "age": 67,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 15.0073,
+      "lower": 14.5653,
+      "upper": 15.4493
+    },
+    {
+      "age": 68,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 14.8717,
+      "lower": 14.4306,
+      "upper": 15.3128
+    },
+    {
+      "age": 69,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 14.736,
+      "lower": 14.2956,
+      "upper": 15.1764
+    },
+    {
+      "age": 70,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 14.6004,
+      "lower": 14.1604,
+      "upper": 15.0404
+    },
+    {
+      "age": 71,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 14.4647,
+      "lower": 14.0249,
+      "upper": 14.9046
+    },
+    {
+      "age": 72,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 14.3291,
+      "lower": 13.8891,
+      "upper": 14.769
+    },
+    {
+      "age": 73,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 14.1934,
+      "lower": 13.7531,
+      "upper": 14.6337
+    },
+    {
+      "age": 74,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 14.0578,
+      "lower": 13.6169,
+      "upper": 14.4987
+    },
+    {
+      "age": 75,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 13.9222,
+      "lower": 13.4804,
+      "upper": 14.3639
+    },
+    {
+      "age": 76,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 13.7865,
+      "lower": 13.3436,
+      "upper": 14.2294
+    },
+    {
+      "age": 77,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 13.6509,
+      "lower": 13.2066,
+      "upper": 14.0951
+    },
+    {
+      "age": 78,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 13.5152,
+      "lower": 13.0694,
+      "upper": 13.961
+    },
+    {
+      "age": 79,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 13.3796,
+      "lower": 12.9319,
+      "upper": 13.8272
+    },
+    {
+      "age": 80,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 13.2439,
+      "lower": 12.7942,
+      "upper": 13.6937
+    },
+    {
+      "age": 81,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 13.1083,
+      "lower": 12.6562,
+      "upper": 13.5604
+    },
+    {
+      "age": 82,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 12.9726,
+      "lower": 12.518,
+      "upper": 13.4273
+    },
+    {
+      "age": 83,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 12.837,
+      "lower": 12.3795,
+      "upper": 13.2944
+    },
+    {
+      "age": 84,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 12.7013,
+      "lower": 12.2409,
+      "upper": 13.1618
+    },
+    {
+      "age": 85,
+      "education": "GED",
+      "sleep": "High",
+      "estimate": 12.5657,
+      "lower": 12.102,
+      "upper": 13.0294
+    },
+    {
+      "age": 60,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 16.5485,
+      "lower": 16.3022,
+      "upper": 16.7948
+    },
+    {
+      "age": 61,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 16.4129,
+      "lower": 16.172,
+      "upper": 16.6537
+    },
+    {
+      "age": 62,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 16.2772,
+      "lower": 16.0415,
+      "upper": 16.5129
+    },
+    {
+      "age": 63,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 16.1416,
+      "lower": 15.9107,
+      "upper": 16.3725
+    },
+    {
+      "age": 64,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 16.0059,
+      "lower": 15.7794,
+      "upper": 16.2324
+    },
+    {
+      "age": 65,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 15.8703,
+      "lower": 15.6477,
+      "upper": 16.0928
+    },
+    {
+      "age": 66,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 15.7346,
+      "lower": 15.5156,
+      "upper": 15.9537
+    },
+    {
+      "age": 67,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 15.599,
+      "lower": 15.3831,
+      "upper": 15.8149
+    },
+    {
+      "age": 68,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 15.4634,
+      "lower": 15.25,
+      "upper": 15.6767
+    },
+    {
+      "age": 69,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 15.3277,
+      "lower": 15.1164,
+      "upper": 15.539
+    },
+    {
+      "age": 70,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 15.1921,
+      "lower": 14.9824,
+      "upper": 15.4018
+    },
+    {
+      "age": 71,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 15.0564,
+      "lower": 14.8478,
+      "upper": 15.2651
+    },
+    {
+      "age": 72,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 14.9208,
+      "lower": 14.7126,
+      "upper": 15.1289
+    },
+    {
+      "age": 73,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 14.7851,
+      "lower": 14.577,
+      "upper": 14.9933
+    },
+    {
+      "age": 74,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 14.6495,
+      "lower": 14.4408,
+      "upper": 14.8582
+    },
+    {
+      "age": 75,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 14.5138,
+      "lower": 14.304,
+      "upper": 14.7236
+    },
+    {
+      "age": 76,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 14.3782,
+      "lower": 14.1668,
+      "upper": 14.5896
+    },
+    {
+      "age": 77,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 14.2425,
+      "lower": 14.029,
+      "upper": 14.4561
+    },
+    {
+      "age": 78,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 14.1069,
+      "lower": 13.8907,
+      "upper": 14.3231
+    },
+    {
+      "age": 79,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 13.9713,
+      "lower": 13.752,
+      "upper": 14.1905
+    },
+    {
+      "age": 80,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 13.8356,
+      "lower": 13.6128,
+      "upper": 14.0585
+    },
+    {
+      "age": 81,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 13.7,
+      "lower": 13.4731,
+      "upper": 13.9268
+    },
+    {
+      "age": 82,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 13.5643,
+      "lower": 13.333,
+      "upper": 13.7956
+    },
+    {
+      "age": 83,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 13.4287,
+      "lower": 13.1926,
+      "upper": 13.6648
+    },
+    {
+      "age": 84,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 13.293,
+      "lower": 13.0518,
+      "upper": 13.5343
+    },
+    {
+      "age": 85,
+      "education": "High school graduate",
+      "sleep": "High",
+      "estimate": 13.1574,
+      "lower": 12.9106,
+      "upper": 13.4042
+    },
+    {
+      "age": 60,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 17.615,
+      "lower": 17.3858,
+      "upper": 17.8441
+    },
+    {
+      "age": 61,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 17.4793,
+      "lower": 17.2544,
+      "upper": 17.7042
+    },
+    {
+      "age": 62,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 17.3437,
+      "lower": 17.1225,
+      "upper": 17.5648
+    },
+    {
+      "age": 63,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 17.208,
+      "lower": 16.9902,
+      "upper": 17.4258
+    },
+    {
+      "age": 64,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 17.0724,
+      "lower": 16.8575,
+      "upper": 17.2873
+    },
+    {
+      "age": 65,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 16.9367,
+      "lower": 16.7242,
+      "upper": 17.1493
+    },
+    {
+      "age": 66,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 16.8011,
+      "lower": 16.5904,
+      "upper": 17.0118
+    },
+    {
+      "age": 67,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 16.6655,
+      "lower": 16.4562,
+      "upper": 16.8747
+    },
+    {
+      "age": 68,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 16.5298,
+      "lower": 16.3213,
+      "upper": 16.7383
+    },
+    {
+      "age": 69,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 16.3942,
+      "lower": 16.186,
+      "upper": 16.6023
+    },
+    {
+      "age": 70,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 16.2585,
+      "lower": 16.0501,
+      "upper": 16.4669
+    },
+    {
+      "age": 71,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 16.1229,
+      "lower": 15.9137,
+      "upper": 16.3321
+    },
+    {
+      "age": 72,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 15.9872,
+      "lower": 15.7767,
+      "upper": 16.1977
+    },
+    {
+      "age": 73,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 15.8516,
+      "lower": 15.6393,
+      "upper": 16.0639
+    },
+    {
+      "age": 74,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 15.7159,
+      "lower": 15.5013,
+      "upper": 15.9306
+    },
+    {
+      "age": 75,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 15.5803,
+      "lower": 15.3628,
+      "upper": 15.7978
+    },
+    {
+      "age": 76,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 15.4446,
+      "lower": 15.2239,
+      "upper": 15.6654
+    },
+    {
+      "age": 77,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 15.309,
+      "lower": 15.0845,
+      "upper": 15.5335
+    },
+    {
+      "age": 78,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 15.1734,
+      "lower": 14.9447,
+      "upper": 15.4021
+    },
+    {
+      "age": 79,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 15.0377,
+      "lower": 14.8044,
+      "upper": 15.271
+    },
+    {
+      "age": 80,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 14.9021,
+      "lower": 14.6638,
+      "upper": 15.1403
+    },
+    {
+      "age": 81,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 14.7664,
+      "lower": 14.5229,
+      "upper": 15.01
+    },
+    {
+      "age": 82,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 14.6308,
+      "lower": 14.3815,
+      "upper": 14.88
+    },
+    {
+      "age": 83,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 14.4951,
+      "lower": 14.2399,
+      "upper": 14.7503
+    },
+    {
+      "age": 84,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 14.3595,
+      "lower": 14.098,
+      "upper": 14.621
+    },
+    {
+      "age": 85,
+      "education": "Some college",
+      "sleep": "High",
+      "estimate": 14.2238,
+      "lower": 13.9558,
+      "upper": 14.4918
+    },
+    {
+      "age": 60,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 19.13,
+      "lower": 18.9049,
+      "upper": 19.3552
+    },
+    {
+      "age": 61,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 18.9944,
+      "lower": 18.774,
+      "upper": 19.2148
+    },
+    {
+      "age": 62,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 18.8588,
+      "lower": 18.6427,
+      "upper": 19.0748
+    },
+    {
+      "age": 63,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 18.7231,
+      "lower": 18.511,
+      "upper": 18.9352
+    },
+    {
+      "age": 64,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 18.5875,
+      "lower": 18.3788,
+      "upper": 18.7962
+    },
+    {
+      "age": 65,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 18.4518,
+      "lower": 18.2461,
+      "upper": 18.6576
+    },
+    {
+      "age": 66,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 18.3162,
+      "lower": 18.1129,
+      "upper": 18.5195
+    },
+    {
+      "age": 67,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 18.1805,
+      "lower": 17.9792,
+      "upper": 18.3819
+    },
+    {
+      "age": 68,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 18.0449,
+      "lower": 17.8449,
+      "upper": 18.2449
+    },
+    {
+      "age": 69,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 17.9092,
+      "lower": 17.7101,
+      "upper": 18.1084
+    },
+    {
+      "age": 70,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 17.7736,
+      "lower": 17.5747,
+      "upper": 17.9725
+    },
+    {
+      "age": 71,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 17.638,
+      "lower": 17.4388,
+      "upper": 17.8371
+    },
+    {
+      "age": 72,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 17.5023,
+      "lower": 17.3023,
+      "upper": 17.7023
+    },
+    {
+      "age": 73,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 17.3667,
+      "lower": 17.1652,
+      "upper": 17.5681
+    },
+    {
+      "age": 74,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 17.231,
+      "lower": 17.0276,
+      "upper": 17.4344
+    },
+    {
+      "age": 75,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 17.0954,
+      "lower": 16.8895,
+      "upper": 17.3012
+    },
+    {
+      "age": 76,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 16.9597,
+      "lower": 16.7509,
+      "upper": 17.1686
+    },
+    {
+      "age": 77,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 16.8241,
+      "lower": 16.6118,
+      "upper": 17.0364
+    },
+    {
+      "age": 78,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 16.6884,
+      "lower": 16.4722,
+      "upper": 16.9047
+    },
+    {
+      "age": 79,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 16.5528,
+      "lower": 16.3322,
+      "upper": 16.7734
+    },
+    {
+      "age": 80,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 16.4171,
+      "lower": 16.1918,
+      "upper": 16.6425
+    },
+    {
+      "age": 81,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 16.2815,
+      "lower": 16.0509,
+      "upper": 16.5121
+    },
+    {
+      "age": 82,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 16.1459,
+      "lower": 15.9098,
+      "upper": 16.3819
+    },
+    {
+      "age": 83,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 16.0102,
+      "lower": 15.7683,
+      "upper": 16.2522
+    },
+    {
+      "age": 84,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 15.8746,
+      "lower": 15.6264,
+      "upper": 16.1227
+    },
+    {
+      "age": 85,
+      "education": "College and above",
+      "sleep": "High",
+      "estimate": 15.7389,
+      "lower": 15.4843,
+      "upper": 15.9935
+    }
+  ]
+}
