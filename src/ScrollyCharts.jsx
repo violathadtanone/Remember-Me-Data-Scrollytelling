@@ -216,7 +216,7 @@ export function AgeStory() {
   const steps = [
     { label: 'A GLIMPSE AT 60', title: 'What about growing older?', text: 'Start with estimated averages for 60-year-old high school graduates. These points describe groups, not individual people.' },
     { label: 'A GLIMPSE AT 70', title: 'A different age, different people.', text: 'At 70, the estimated scores look different. This compares different respondents; it does not follow the same people over time.' },
-    { label: 'A GLIMPSE AT 80', title: 'Does the connection change with age?', text: 'We did not find clear evidence that the connection between sleep and thinking differed by age. That does not prove it stays identical.' },
+    { label: 'A GLIMPSE AT 80', title: 'Does the connection change with age?', text: 'In our primary analysis, we did not find clear evidence that the connection between sleep and cognitive performance differed by age. That does not prove the relationship is identical at every age.' },
     { label: 'ANOTHER PART OF THE PICTURE', title: 'Education matters, too.', text: 'At age 70, compare the usually-rested group across two education levels. These are associations, not proof of what caused the difference.' },
   ]
   const x = scaleLinear().domain([0, 27]).range([165, 610])
